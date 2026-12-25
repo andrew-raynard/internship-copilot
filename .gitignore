@@ -3,3 +3,5 @@
 .env
 __pycache__/
 *.pyc
+saved_internships.json
+*.tmp
